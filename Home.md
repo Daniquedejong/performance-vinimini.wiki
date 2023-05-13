@@ -1,6 +1,6 @@
 ## Vind je weg
 
-🔍 [Anaylse](https://github.com/Daniquedejong/performance-vinimini/wiki/1.-Analyseren)
+🔍 [Analyseren](https://github.com/Daniquedejong/performance-vinimini/wiki/1.-Analyseren)
 
 📝 [Ontwerpen](https://github.com/Daniquedejong/performance-vinimini/wiki/2.-Ontwerpen) 
 
