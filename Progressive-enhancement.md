@@ -3,7 +3,7 @@
 
 Tijdens het bouwen van de ``` nav ``` wilden we op mobile first een hamburgermenu navbar bouwen. Dit doe je met ``` javascript ```, daarna dachten we aan de mensen die oude devices gebruiken en dat sommigen geen ``` javascript ``` hebben.
 
-Eerst heeft Badr het hamburgermenu gebouwd met javascript. Hoe hij dat heeft gedaan kan je terug vinden in de [bouwfase](https://github.com/iBadr49/performance-vinimini/wiki/3.-Bouwen), daarna heeft hij een ``` noscript ``` code geschreven en daar heeft hij een andere style gemaakt voor de ``` nav ``` wanneer ``` javascript ``` disabeld is.
+Eerst heeft Badr het hamburgermenu gebouwd met javascript. Hoe hij dat heeft gedaan kan je terug vinden in de [bouwfase](https://github.com/iBadr49/performance-vinimini/wiki/3.-Bouwen), daarna heeft hij een ``` noscript ``` code geschreven en daar heeft hij een andere style gemaakt voor de ``` nav ``` wanneer ``` javascript ``` disabeld is. Dit heeft hij mij allemaal goed uitgelegd en ik kon hier goed van leren!
 
 - Zie hieronder
 ```css
@@ -53,3 +53,5 @@ Eerst heeft Badr het hamburgermenu gebouwd met javascript. Hoe hij dat heeft ged
       </nav>
     </noscript> 
 ```
+
+Verder heb ik aan performance gewerkt. Wat ik hieraan heb gedaan kan je lezen in de [living styleguide](https://github.com/Daniquedejong/performance-vinimini/wiki/Living-styleguide) pagina.
