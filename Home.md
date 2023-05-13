@@ -22,3 +22,5 @@
 💻 [Performance Audit | Danique](https://github.com/Daniquedejong/performance-vinimini/wiki/Performance-Audit-%7C-Danique)
 
 📈 [Progressief Enhancement](https://github.com/Daniquedejong/performance-vinimini/wiki/Progressief-Enhancement)
+
+📝 [Logboek](https://github.com/Daniquedejong/performance-vinimini/wiki/Logboek)
