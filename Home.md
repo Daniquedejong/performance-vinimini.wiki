@@ -19,7 +19,7 @@
 
 🧨 [Merge Conflict](https://github.com/Daniquedejong/performance-vinimini/wiki/Merge-conflict)
 
-💻 [Performance Audit | Danique](https://github.com/Daniquedejong/performance-vinimini/wiki/Performance-Audit-%7C-Danique)
+💻 [Performance Audit | Danique](https://github.com/Daniquedejong/performance-vinimini/wiki/Performance-Audit-Danique)
 
 📈 [Progressive Enhancement](https://github.com/Daniquedejong/performance-vinimini/wiki/Progressief-Enhancement)
 
