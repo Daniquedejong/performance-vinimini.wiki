@@ -1,4 +1,4 @@
-# Progressief Enhancement
+# Progressive Enhancement
 ## Navbar
 
 Tijdens het bouwen van de ``` nav ``` wilden we op mobile first een hamburgermenu navbar bouwen. Dit doe je met ``` javascript ```, daarna dachten we aan de mensen die oude devices gebruiken en dat sommigen geen ``` javascript ``` hebben.
